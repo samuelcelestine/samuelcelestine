@@ -39,11 +39,14 @@
 
 ---
 
-### 📊 Mes Statistiques GitHub
+### 📊 Mon Activité GitHub
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=samuelcelestine&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Stats Samuel" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samuelcelestine&layout=compact&theme=tokyonight" alt="Langages Samuel" />
+  <!-- Statistiques de build et d'activité (Streak) -->
+  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=samuelcelestine&theme=tokyonight" alt="Statistiques Samuel" />
+  
+  <!-- Trophées de contributions débloqués -->
+  <img height="180" src="https://github-profile-trophies.vercel.app/?username=samuelcelestine&theme=tokyonight&column=3&margin-w=15&margin-h=15" alt="Trophées Samuel" />
 </p>
 
 ---
