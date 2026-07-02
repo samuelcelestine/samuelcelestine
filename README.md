@@ -1,37 +1,49 @@
-# Salut, moi c'est Samuel Celestine 👋
+# Salut, moi c'est Samuel Celestine
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Statut-À%20la%20recherche%20d'une%20alternance-green?style=for-the-badge" alt="Status">
-  <img src="https://img.shields.io/badge/Localisation-Aix--en--Provence%20/%20Paris-blue?style=for-the-badge" alt="Location">
+  <img src="https://img.shields.io/badge/Statut-Alternance%20Recherchée-green?style=for-the-badge" alt="Statut">
+  <img src="https://img.shields.io/badge/Rythme-1%20mois%20Entreprise%20%2F%201%20mois%20École-orange?style=for-the-badge" alt="Rythme">
+  <img src="https://img.shields.io/badge/Localisation-Aix--en--Provence-blue?style=for-the-badge" alt="Localisation">
 </p>
 
 ---
 
-### 👨‍💻 À propos de moi
+### 💻 À propos
 
-Étudiant en **2ème année de BUT Informatique** à l'IUT d'Aix-Marseille (Parcours : Réalisation d'applications). Passionné par l'informatique et le développement de solutions concrètes.
+Étudiant en **BUT Informatique** (2ème année) à l'IUT d'Aix-Marseille dans le parcours Réalisation d'applications. J'aime concevoir des architectures logicielles propres, modulaires et prêtes à être déployées.
 
-- 🎯 **Objectif :** Alternance d'un an pour ma 3ème année (Septembre 2026 - Septembre 2027).
-- 🚀 **Focus :** Développement Web Full-Stack & Logiciel.
-- 🛠️ **En ce moment :** Perfectionnement sur React et les outils de conteneurisation (Docker).
+* **Recherche :** Un contrat d'alternance d'un an pour ma 3ème année (septembre 2026 - septembre 2027) au rythme de **1 mois en entreprise / 1 mois en formation**.
+* **Expérience marquante :** Développement d'un module de gestion de ressources pour un ERP événementiel d'entreprise (Architecture MVC, PHP/JS, Docker).
+* **En ce moment :** Conception d'API backend (Jakarta EE), d'IHM dynamiques (React) et automatisation d'environnements virtualisés.
 
 ---
 
-### 🚀 Stack Technique
+### 🛠️ Stack Technique
 
-**Web & Mobile** ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+**Web & Front-end**
+![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 
-**Logiciel & Algo** ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+**Back-end & Bases de données**
+![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Outils & Système** ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black) ![JetBrains](https://img.shields.io/badge/JetBrains-000000?style=for-the-badge&logo=JetBrains&logoColor=white) ![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+**Outils & Système**
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+### 📁 Projets Phares
+
+* **YES (ERP Événementiel) :** Optimisation des flux de données et développement d'un module de gestion opérationnelle (PHP, JS, SQL, Docker Compose).
+* **Application de Livraison de Repas :** Architecture orientée services avec création d'une API backend sous Jakarta EE connectée à une base SQL dédiée.
+* **Plateforme Web BDE :** Conception et développement d’un site associatif complet en PHP (Architecture Clean) intégrant une boutique et un système d’authentification sécurisé.
 
 ---
 
 ### 📊 Mes Statistiques GitHub
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=samuelcelestine&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samuelcelestine&layout=compact&theme=tokyonight" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=samuelcelestine&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Stats Samuel" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samuelcelestine&layout=compact&theme=tokyonight" alt="Langages Samuel" />
 </p>
 
 ---
@@ -40,9 +52,9 @@
 
 <p align="left">
   <a href="https://samuel-celestine.netlify.app" target="_blank">
-    <img src="https://img.shields.io/badge/Mon%20Portfolio-Site%20Web-00AD9F?style=for-the-badge&logo=netlify&logoColor=white" />
+    <img src="https://img.shields.io/badge/Mon%20Portfolio-Site%20Web-00AD9F?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/samuel-celestine-9a9588387" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Samuel%20Celestine-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Samuel%20Celestine-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
