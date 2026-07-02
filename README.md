@@ -42,8 +42,8 @@
 ### 📊 Mes Statistiques GitHub
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=samuelcelestine&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Stats Samuel" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samuelcelestine&layout=compact&theme=tokyonight" alt="Langages Samuel" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=samuelcelestine&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Stats Samuel" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samuelcelestine&layout=compact&theme=tokyonight" alt="Langages Samuel" />
 </p>
 
 ---
